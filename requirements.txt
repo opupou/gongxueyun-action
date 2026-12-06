@@ -5,3 +5,5 @@ opencv_python_headless==4.10.0.84
 PyQt5==5.15.11
 pyqt5_sip==12.17.2
 Requests==2.32.5
+Pillow
+opencv-python
